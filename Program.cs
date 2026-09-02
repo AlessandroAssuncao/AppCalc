@@ -1,0 +1,106 @@
+﻿using System;
+
+namespace AppCalc
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            MenuPrincipal();
+        }
+
+        public static void MenuPrincipal()
+        {
+            Console.WriteLine("Escolha a função que deseja utilizar: ");
+            Console.WriteLine("");
+            Console.WriteLine("1 - Calculadora");
+            Console.WriteLine("2 - Cronômetro");
+            Console.WriteLine("3 - Sair");
+            Console.WriteLine("----------------------------------");
+
+            var choice = int.Parse(Console.ReadLine());
+
+            switch (choice)
+            {
+                case 1:
+                    MenuCalculator();
+                    break;
+                case 2:
+                    StopwatchStart();
+                    MenuPrincipal();
+                    break;
+                case 3:
+                    Environment.Exit(0);
+                    break;
+                default:
+                    Console.WriteLine("Opção inválida. Tente novamente.");
+                    MenuPrincipal();
+                    break;
+            }
+        }
+
+
+        public static void MenuCalculator()
+        {
+            Console.WriteLine("Escolha uma operação: ");
+            Console.WriteLine("");
+            Console.WriteLine("1 - Soma");
+            Console.WriteLine("2 - Subtração");
+            Console.WriteLine("3 - Multiplicação");
+            Console.WriteLine("4 - Divisão");
+            Console.WriteLine("5 - Potência");
+            Console.WriteLine("6 - Raiz Quadrada");
+            Console.WriteLine("7 - Teorema de Pitágoras");
+            Console.WriteLine("8 - Sair");
+
+            Console.WriteLine("----------------------------------");
+
+            var choice = int.Parse(Console.ReadLine());
+
+            switch (choice)
+            {
+
+                case 1:
+                    Calculator.Soma();
+                    MenuCalculator();
+                    break;
+                case 2:
+                    Calculator.Subtracao();
+                    MenuCalculator();
+                    break;
+                case 3:
+                    Calculator.Multiplicacao();
+                    MenuCalculator();
+                    break;
+                case 4:
+                    Calculator.Divisao();
+                    MenuCalculator();
+                    break;
+                case 5:
+                    Calculator.Potencia();
+                    MenuCalculator();
+                    break;
+                case 6:
+                    Calculator.RaizQuadrada();
+                    MenuCalculator  ();
+                    break;
+                case 7:
+                    Calculator.TeoremaDePitagoras();
+                    MenuCalculator();
+                    break;
+                case 8:
+                    Environment.Exit(0);
+                    break;
+                default:
+                    Console.WriteLine("Opção inválida. Tente novamente.");
+                    MenuCalculator  ();
+                    break;
+            }
+        }
+
+        public static void StopwatchStart()
+        {
+            Stopwatch.Start();
+        }
+    }
+}
