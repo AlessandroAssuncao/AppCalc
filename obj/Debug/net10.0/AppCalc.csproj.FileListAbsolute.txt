@@ -12,3 +12,4 @@ C:\AppCalc\obj\Debug\net10.0\refint\AppCalc.dll
 C:\AppCalc\obj\Debug\net10.0\AppCalc.pdb
 C:\AppCalc\obj\Debug\net10.0\AppCalc.genruntimeconfig.cache
 C:\AppCalc\obj\Debug\net10.0\ref\AppCalc.dll
+C:\AppCalc\obj\Debug\net10.0\AppCalc.sourcelink.json

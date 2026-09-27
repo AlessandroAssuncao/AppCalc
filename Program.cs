@@ -18,7 +18,7 @@ namespace AppCalc
             Console.WriteLine("3 - Sair");
             Console.WriteLine("----------------------------------");
 
-            var choice = int.Parse(Console.ReadLine());
+            var choice = int.Parse(Console.ReadLine()!);
 
             switch (choice)
             {
@@ -26,8 +26,7 @@ namespace AppCalc
                     MenuCalculator();
                     break;
                 case 2:
-                    StopwatchStart();
-                    MenuPrincipal();
+                    MenuStopwatch();                   
                     break;
                 case 3:
                     Environment.Exit(0);
@@ -38,7 +37,6 @@ namespace AppCalc
                     break;
             }
         }
-
 
         public static void MenuCalculator()
         {
@@ -55,7 +53,7 @@ namespace AppCalc
 
             Console.WriteLine("----------------------------------");
 
-            var choice = int.Parse(Console.ReadLine());
+            var choice = int.Parse(Console.ReadLine()!);
 
             switch (choice)
             {
@@ -98,9 +96,19 @@ namespace AppCalc
             }
         }
 
-        public static void StopwatchStart()
+         public static void MenuStopwatch()
         {
-            Stopwatch.Start();
+            Console.Clear();
+            Console.WriteLine("S = Segundos");
+            Console.WriteLine("M = Minutos");
+            Console.WriteLine("H = Horas");
+            Console.WriteLine("0 = Voltar ao menu principal");
+            Console.WriteLine("Quanto tempo deseja contar: ");
+            Console.WriteLine("Exemplo: 10s = 10 segundos, 5m = 5 minutos, 1h = 1 hora");
+            Console.WriteLine("----------------------------------");
+
+            Stopwatch.Selection();
+
         }
     }
 }
