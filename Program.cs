@@ -15,7 +15,8 @@ namespace AppCalc
             Console.WriteLine("");
             Console.WriteLine("1 - Calculadora");
             Console.WriteLine("2 - Cronômetro");
-            Console.WriteLine("3 - Sair");
+            Console.WriteLine("3 - Editor");
+            Console.WriteLine("4 - Sair");
             Console.WriteLine("----------------------------------");
 
             var choice = int.Parse(Console.ReadLine()!);
@@ -26,9 +27,12 @@ namespace AppCalc
                     MenuCalculator();
                     break;
                 case 2:
-                    MenuStopwatch();                   
+                    MenuStopwatch();
                     break;
                 case 3:
+                    MenuTextEditor();
+                    break;
+                case 4:
                     Environment.Exit(0);
                     break;
                 default:
@@ -109,6 +113,24 @@ namespace AppCalc
 
             Stopwatch.Selection();
 
+        }
+
+        public static void MenuTextEditor()
+        {
+            Console.Clear();
+            Console.WriteLine("O que você deseja fazer?");
+            Console.WriteLine("1 - Abrir um arquivo");
+            Console.WriteLine("2 - Criar um novo arquivo");
+            Console.WriteLine("0 - Sair");
+            short option = short.Parse(Console.ReadLine());
+
+            switch (option)
+            {
+                case 0: System.Environment.Exit(0); break;
+                case 1: TextEditor.Open(); break;
+                case 2: TextEditor.Create(); break;
+                default: MenuTextEditor (); break;
+            }
         }
     }
 }
