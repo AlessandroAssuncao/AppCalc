@@ -2,7 +2,7 @@
 
 namespace AppCalc
 {
-    class Program
+     class Program
     {
         static void Main(string[] args)
         {
@@ -129,8 +129,13 @@ namespace AppCalc
                 case 0: System.Environment.Exit(0); break;
                 case 1: TextEditor.Open(); break;
                 case 2: TextEditor.Create(); break;
-                default: MenuTextEditor (); break;
+                default:
+                    Console.WriteLine("Opção inválida!");
+                    Console.ReadKey();
+                    break;
             }
+
+            MenuTextEditor ();
         }
     }
 }
